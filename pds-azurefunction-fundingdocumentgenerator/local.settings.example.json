@@ -7,8 +7,6 @@
     "AzureWebJobsStorage": "",
     "AzureWebJobsDashboard": "UseDevelopmentStorage=true",
     "BaseSiteUrl": "",
-    "BlobStorage_ConnectionString": "",
-    "BlobStorage_ContainerName": "",
     "DestinationStorage": "",
     "DocumentGeneratorScheduleTriggerTime": "* * * * *",
     "Environment": "local",

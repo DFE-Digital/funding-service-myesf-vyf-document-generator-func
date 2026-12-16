@@ -23,7 +23,6 @@
     <PackageReference Include="Aspose.Cells" Version="22.2.0" />
     <PackageReference Include="Aspose.HTML.Drawing" Version="25.5.0" />
     <PackageReference Include="Aspose.PDF" Version="22.2.0" />
-    <PackageReference Include="Azure.Storage.Blobs" Version="12.25.0" />
     <PackageReference Include="Azure.Storage.Files.Shares" Version="12.6.0" />
     <PackageReference Include="Microsoft.Extensions.Configuration" Version="10.0.0" />
     <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="10.0.0" />

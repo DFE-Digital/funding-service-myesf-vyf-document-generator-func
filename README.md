@@ -18,7 +18,6 @@ The application integrates with multiple Azure services including:
 - Azure Service Bus
 - Azure Cosmos DB
 - Azure Storage
-- Azure Blob Storage
 - Application Insights
  
 The service is responsible for processing document generation requests and generating funding statements, allocation documents and reports used within the MYESF ecosystem.
@@ -41,8 +40,6 @@ Included in the repository is an `local.settings.example.json` file which can be
     "AzureWebJobsStorage": "",
     "AzureWebJobsDashboard": "UseDevelopmentStorage=true",
     "BaseSiteUrl": "",
-    "BlobStorage_ConnectionString": "",
-    "BlobStorage_ContainerName": "",
     "DestinationStorage": "",
     "DocumentGeneratorScheduleTriggerTime": "* * * * *",
     "Environment": "local",
@@ -97,12 +94,6 @@ Included in the repository is an `local.settings.example.json` file which can be
 
 - **`BaseSiteUrl`**  
   The base URL used when generating links and references within generated documents.
-
-- **`BlobStorage_ConnectionString`**  
-  The Azure Blob Storage connection string used for storing generated files.
-
-- **`BlobStorage_ContainerName`**  
-  The blob container where generates documents are stored.
 
 - **`DestinationStorage`**  
   Determines the storage mechanism used by generates document processing.
