@@ -54,31 +54,7 @@
       "type": "string"
     },    
     "destinationStorage": {
-      "type": "string",
-      "defaultValue": "OneDrive"
-    },
-    "blobStorage_ConnectionString": {
       "type": "string"
-    },
-    "blobStorage_ContainerName": {
-      "type": "string",
-      "defaultValue": "generatedpdfs"
-    },
-    "oneDrive_ClientId": {
-      "type": "string"
-    },
-    "oneDrive_ClientSecret": {
-      "type": "string"
-    },
-    "oneDrive_RefreshToken": {
-      "type": "string"
-    },
-    "oneDrive_RedirectUri": {
-      "type": "string"
-    },
-    "oneDrive_RootPath": {
-      "type": "string",
-      "defaultValue": "/Documents/"
     },
     "documentGeneratorScheduleTriggerTime": {
       "type": "string",
@@ -641,42 +617,6 @@
               {
                 "name": "DestinationStorage",
                 "value": "[parameters('destinationStorage')]"
-              },
-              {
-                "name": "BlobStorage_ConnectionString",
-                "value": "[parameters('blobStorage_ConnectionString')]"
-              },
-              {
-                "name": "BlobStorage_ContainerName",
-                "value": "[parameters('blobStorage_ContainerName')]"
-              },
-              {
-                "name": "OneDrive_ClientId",
-                "value": "[parameters('oneDrive_ClientId')]"
-              },
-              {
-                "name": "OneDrive_ClientSecret",
-                "value": "[parameters('oneDrive_ClientSecret')]"
-              },
-              {
-                "name": "OneDrive_RefreshToken",
-                "value": "[parameters('oneDrive_RefreshToken')]"
-              },
-              {
-                "name": "OneDrive_RootPath",
-                "value": "[parameters('oneDrive_RootPath')]"
-              },
-              {
-                "name": "OneDrive_RedirectUri",
-                "value": "[parameters('oneDrive_RedirectUri')]"
-              },
-              {
-                "name": "OneDrive_AuthorityUri",
-                "value": "https://login.microsoftonline.com/common/oauth2/v2.0/token]"
-              },
-              {
-                "name": "OneDrive_BaseUri",
-                "value": "https://graph.microsoft.com/v1.0"
               },
               {
                 "name": "FileRepoStorage_ConnectionString",
